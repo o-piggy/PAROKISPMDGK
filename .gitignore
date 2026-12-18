@@ -1,0 +1,5 @@
+# Daftar putih: hanya wp-ijen dan wordpress yang boleh masuk repo.
+/*
+!/.gitignore
+!/wp-ijen/
+!/wordpress/

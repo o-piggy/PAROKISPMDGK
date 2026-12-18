@@ -1,0 +1,11 @@
+/* Tampilan editor mendekati tampilan situs. */
+body {
+	font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+	font-size: 17px;
+	line-height: 1.65;
+	color: #2a211c;
+}
+h1, h2, h3, h4 {
+	font-family: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+	color: #4a2c1d;
+}
